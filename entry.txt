@@ -1,0 +1,1 @@
+Today's horoscope: you will find a bug in production at exactly 4:59 PM on a Friday, and the fix will be a single character that takes three hours to write.
